@@ -69,10 +69,15 @@ body {
   margin: 0 !important;
 }
 
+/* Keep Aerial View and Virtual Visit visible */
 #viewerNavigationDiv input,
-#viewerNavigationDiv label,
+#viewerNavigationDiv label {
+  visibility: visible !important;
+}
+
+/* Hide ONLY the level selector */
 #levelsAndCameras {
-  visibility: hidden !important;
+  display: none !important;
 }
 
 /* CUSTOM TECHDESIGN FOOTER */
